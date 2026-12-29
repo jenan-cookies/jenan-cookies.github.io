@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jenan Cookies | منيو الكوكيز</title>
+<link id="fav-icon" rel="icon" type="image/svg+xml" href="">
+<link id="fav-shortcut" rel="shortcut icon" type="image/svg+xml" href="">
+<link id="fav-apple" rel="apple-touch-icon" href="">
+<meta name="claude:search" content="منيو تفاعلي لمتجر Jenan Cookies بثيم وردي. يتصفح الزائر الكوكيز والكيك والمشروبات، يضيفها للسلة، ثم يرسل الطلب عبر الواتساب. Interactive cookie shop menu with cart and WhatsApp ordering.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbc3da;--card:#ffe4ef;--soft:#fbbfd8;--deep:#a3004f;--ink:#6b0f45;--hot:#e8408a;--white:#fff6fa;
+  --nav-bg:#fbc3daf2;--sec-border:#d96a9e;--backdrop:#4a0a3088;--err:#b0003a;
+  --logo-outer:#ffe4ef;--logo-ring:#820742;--logo-inner:#ffd9e8;--logo-text:#820742;
+  --sadu-stripe:none;--sadu-frame:none
+}
+body[data-theme="national"]{
+  --bg:#cde6d5;--card:#eef7f1;--soft:#b6dac3;--deep:#005430;--ink:#0b3b26;--hot:#168049;--white:#f7fcf9;
+  --nav-bg:#cde6d5f2;--sec-border:#3f8b62;--backdrop:#082b1b88;--err:#9e1b24;
+  --logo-outer:#eef7f1;--logo-ring:#005430;--logo-inner:#dff0e5;--logo-text:#005430;
+  --sadu-stripe:none;--sadu-frame:none
+}
+body[data-theme="founding"]{
+  --bg:#e6d5be;--card:#f7efe4;--soft:#d7c0a1;--deep:#6e262b;--ink:#46191d;--hot:#9c4a3e;--white:#fdf9f3;
+  --nav-bg:#e6d5bef2;--sec-border:#8f4a3e;--backdrop:#2d141288;--err:#8f1d24;
+  --logo-outer:#f7efe4;--logo-ring:#6e262b;--logo-inner:#eadcc8;--logo-text:#6e262b;
+  --sadu-stripe:
+    linear-gradient(135deg,#6e262b 25%,transparent 25%) -10px 0/20px 20px,
+    linear-gradient(225deg,#6e262b 25%,transparent 25%) -10px 0/20px 20px,
+    linear-gradient(315deg,#b5895a 25%,transparent 25%) 0 0/20px 20px,
+    linear-gradient(45deg,#3b1d1a 25%,#d7c0a1 25%) 0 0/20px 20px;
+  --sadu-frame:
+    repeating-linear-gradient(45deg,#6e262b 0 6px,#d7c0a1 6px 12px,#3b1d1a 12px 16px,#f7efe4 16px 22px)
+}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scrollbar-width:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,dialog::-webkit-scrollbar{display:none}
+body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg) radial-gradient(var(--white) 1.5px,transparent 2px) 0 0/34px 34px;color:var(--ink);line-height:1.6;padding-bottom:110px;scrollbar-width:none}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+.wrap{max-width:920px;margin:auto;padding:0 16px}a{color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sadu-band{display:none;height:14px;width:100%;background:var(--sadu-stripe);border-bottom:2px solid var(--deep);box-shadow:inset 0 2px 0 #fdf9f3aa}
+body[data-theme="founding"] .sadu-band{display:block}
+header{text-align:center;padding:28px 16px 8px}
+#logo-slot{display:flex;justify-content:center;align-items:center}
+.logo{width:170px;height:170px;border-radius:50%;object-fit:cover;box-shadow:0 12px 30px color-mix(in srgb,var(--deep) 25%,transparent);animation:float 5s ease-in-out infinite;background:var(--white);display:block}
+body[data-theme="founding"] .logo{outline:5px dashed #b5895a;outline-offset:-11px}
+@keyframes float{50%{transform:translateY(-8px) rotate(2deg)}}
+.ribbon{display:inline-block;margin-top:18px;background:var(--deep);color:var(--white);padding:8px 44px;border-radius:18px;outline:2px dashed var(--soft);outline-offset:-7px;font-size:clamp(24px,6vw,36px);font-weight:800}
+header p{margin-top:10px;font-weight:500;font-size:18px}
+</style>
+<div class="sadu-band" aria-hidden="true"></div>
+<header>
+<div id="logo-slot" aria-label="شعار Jenan Cookies">
+  <svg class="logo" id="brand-logo-svg" viewBox="0 0 240 240" role="img" aria-label="شعار Jenan Cookies">
+    <circle cx="120" cy="120" r="118" fill="var(--logo-outer)"/>
+    <circle cx="120" cy="120" r="106" fill="var(--logo-ring)"/>
+    <path id="scallop-shape" fill="var(--logo-inner)"/>
+    <path fill="#fff" d="M120 50c2.5 14 7 18.5 21 21-14 2.5-18.5 7-21 21-2.5-14-7-18.5-21-21 14-2.5 18.5-7 21-21z"/>
+    <path fill="#fff" d="M120 151c2.2 12.5 6.3 16.5 18.8 18.8-12.5 2.2-16.5 6.3-18.8 18.8-2.2-12.5-6.3-16.5-18.8-18.8 12.5-2.2 16.5-6.3 18.8-18.8z"/>
+    <text x="120" y="116" text-anchor="middle" fill="var(--logo-text)" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="700" letter-spacing="-0.5">jenan</text>
+    <text x="120" y="149" text-anchor="middle" fill="var(--logo-text)" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-0.4">cookies</text>
+  </svg>
+</div>
+<br><h1 class="ribbon">منيو الكوكيز</h1>
+<p>نستقبل طلباتكم بكل حب ♡</p>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--nav-bg);padding:10px 0}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:2px}
+.tabs button{white-space:nowrap;background:var(--card);padding:7px 16px;border-radius:99px;font-weight:700;transition:.2s}
+.tabs button[aria-pressed=true]{background:var(--deep);color:var(--white)}
+</style>
+<nav><div class="wrap"><div class="tabs" id="tabs"></div></div></nav>
+
+<style>
+section.menu-sec{background:var(--card);border-radius:28px;padding:20px 14px;margin-top:18px;border:2px dashed var(--sec-border);outline:8px solid var(--card);outline-offset:-2px}
+body[data-theme="founding"] section.menu-sec{border:6px solid transparent;border-image:var(--sadu-frame) 1;border-radius:0;outline:none;box-shadow:0 10px 24px #3b1d1a26}
+body[data-theme="founding"] .item{border-radius:12px;border-bottom:4px solid #b5895a}
+main{padding-top:4px}
+h2{width:max-content;margin:0 auto 16px;background:var(--soft);padding:4px 34px;border-radius:99px;font-size:23px}
+h2::before,h2::after{content:"✦";color:var(--deep);margin:0 10px;font-size:14px}
+.grid{display:flex;flex-wrap:wrap;gap:12px}
+.item{flex:1 1 250px;align-content:start;background:var(--white);border-radius:20px;padding:14px;display:grid;grid-template-columns:58px 1fr;gap:4px 12px;align-items:center;transition:transform .2s,box-shadow .2s;border:2px solid transparent;position:relative}
+.item:hover{transform:translateY(-3px);box-shadow:0 10px 22px color-mix(in srgb,var(--deep) 16%,transparent)}
+.item.on{border-color:var(--hot)}
+.item svg,.item .thumb{width:58px;height:58px;grid-row:span 2;border-radius:50%;object-fit:cover;background:var(--card)}
+.item h3{font-size:17px;line-height:1.35}
+.badge-new{display:inline-block;background:var(--hot);color:#fff;font-size:11px;font-weight:800;padding:1px 8px;border-radius:99px;margin-inline-start:6px;vertical-align:middle}
+.price{font-weight:800;color:var(--deep);font-size:18px}.price small{font-size:12px;font-weight:500}
+.act{grid-column:1/-1;margin-top:6px}
+.add{width:100%;background:var(--soft);border-radius:99px;padding:7px;font-weight:700}
+.add:hover{background:var(--deep);color:var(--white)}
+.add[disabled]{opacity:.55;cursor:not-allowed;background:var(--card)}
+.qty{display:flex;align-items:center;justify-content:space-between;background:var(--card);border-radius:99px;padding:3px}
+.qty button{width:34px;height:34px;border-radius:50%;background:var(--deep);color:var(--white);font-size:21px;line-height:1}
+.qty b{min-width:30px;text-align:center}
+.empty{text-align:center;padding:40px;font-weight:700}
+</style>
+<style>
+.item svg{cursor:pointer}
+.wiggle svg{animation:wig .6s ease 2}@keyframes wig{25%{transform:rotate(-18deg) scale(1.12)}75%{transform:rotate(18deg) scale(1.12)}}
+.enter section{animation:rise .45s ease both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.fly{position:fixed;z-index:20;pointer-events:none;color:var(--hot);font-size:20px}
+#toast{position:fixed;z-index:9;bottom:80px;left:50%;transform:translate(-50%,10px);background:var(--white);border:2px solid var(--hot);border-radius:99px;padding:6px 18px;font-weight:700;width:max-content;max-width:90vw;opacity:0;pointer-events:none;transition:.25s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<main class="wrap enter" id="menu"></main>
+<div id="toast" role="status"></div>
+
+<style>
+footer.wrap{text-align:center;padding-top:48px}
+.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0}
+.links a{background:var(--deep);color:var(--white);text-decoration:none;padding:9px 18px;border-radius:99px;font-weight:700}
+.brand{font-family:'Young Serif',serif;font-size:24px}
+</style>
+<footer class="wrap">
+<div class="brand" dir="ltr">Jenan Cookies</div>
+<div class="links">
+<a href="https://wa.me/966567443980" target="_blank" rel="noopener">واتساب <bdi dir="ltr">0567443980</bdi></a>
+<a href="https://www.instagram.com/je_cookiess7" target="_blank" rel="noopener">انستقرام <bdi dir="ltr">@je_cookiess7</bdi></a>
+<a href="https://www.tiktok.com/@je_cookiess7" target="_blank" rel="noopener">تيك توك <bdi dir="ltr">@je_cookiess7</bdi></a>
+</div>
+</footer>
+
+<style>
+#bar{position:fixed;bottom:14px;inset-inline:16px;max-width:520px;margin:auto;z-index:8;background:var(--deep);color:var(--white);border-radius:99px;padding:13px 24px;display:flex;justify-content:space-between;font-weight:800;box-shadow:0 10px 28px color-mix(in srgb,var(--ink) 40%,transparent)}
+#bar[hidden]{display:none}#bar.pop{animation:pop .3s}@keyframes pop{50%{transform:scale(1.05)}}
+dialog{margin:auto auto 0;width:min(560px,100%);max-width:100%;max-height:92vh;border:0;border-radius:28px 28px 0 0;background:var(--card);color:var(--ink);padding:20px;scrollbar-width:none}
+dialog::backdrop{background:var(--backdrop)}
+.top{display:grid;grid-template-columns:36px 1fr 36px;align-items:center;margin-bottom:14px}
+.top h2{grid-column:2;margin:0 auto}
+#close{grid-column:3;justify-self:end;width:36px;height:36px;display:grid;place-items:center;font-size:28px}
+.line-card{background:var(--white);border-radius:18px;padding:12px 14px;margin-bottom:10px;border:1.5px solid var(--soft)}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.line span{flex:1;font-weight:700;line-height:1.35}
+.line .qty{flex:0 0 auto;gap:6px;padding:2px 6px}
+.line .qty button{width:30px;height:30px;font-size:19px}
+.addon-box{margin-top:10px;padding-top:10px;border-top:1px dashed var(--soft)}
+.addon-title{font-size:13px;font-weight:800;color:var(--deep);margin-bottom:8px}
+.addon-opts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.addon-opt{display:inline-flex;align-items:center;gap:7px;width:auto;margin:0;background:var(--card);border:1.5px solid var(--soft);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700;white-space:nowrap;cursor:pointer;transition:.15s;user-select:none}
+.addon-opt::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--deep);background:transparent;flex:0 0 auto;transition:.15s}
+.addon-opt.active{background:var(--deep);color:var(--white);border-color:var(--deep)}
+.addon-opt.active::before{border-color:var(--white);background:var(--white);box-shadow:inset 0 0 0 2px var(--deep)}
+.addon-text{width:100%;margin-top:8px;border:1.5px solid var(--soft);border-radius:12px;padding:8px 11px;background:var(--white);font-size:14px;direction:ltr;text-align:left}
+.addon-note{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:12px;font-weight:700;color:var(--deep)}
+label{display:block;font-weight:700;margin-top:10px}
+dialog input,textarea{width:100%;border:2px solid var(--soft);border-radius:14px;padding:9px 12px;background:var(--white)}
+.deliv{display:flex;gap:8px;margin-top:8px}
+.deliv button{flex:1;background:var(--white);border:2px solid var(--soft);border-radius:14px;padding:9px;font-weight:700;transition:.2s}
+.deliv button[aria-pressed=true]{background:var(--deep);color:var(--white);border-color:var(--deep)}
+.loc-row{display:flex;gap:6px;margin-top:6px}
+.loc-btn{background:var(--soft);padding:0 14px;border-radius:14px;font-weight:700;white-space:nowrap}
+.fee-note{color:var(--deep);font-size:13px;font-weight:700;margin-top:6px}
+.loc-err{color:var(--err);font-size:13px;font-weight:800;margin-top:4px}
+.req-star{color:var(--err);margin-inline-start:2px}
+.pickup-note{background:var(--white);border:2px dashed var(--hot);border-radius:14px;padding:10px 12px;margin-top:8px;font-weight:700;color:var(--deep);font-size:15px}
+.total{display:flex;justify-content:space-between;font-size:21px;font-weight:800;margin:14px 0}
+.send{display:block;text-align:center;background:var(--deep);color:var(--white);border-radius:99px;padding:13px;font-weight:800;text-decoration:none}
+.send[aria-disabled=true]{opacity:.45;cursor:not-allowed}
+</style>
+<button id="bar" aria-haspopup="dialog"><span id="count"></span><span id="sum">0 ر.س</span></button>
+<dialog id="cart" aria-label="سلة الطلب">
+<div class="top"><h2>سلتك</h2><button id="close" aria-label="إغلاق">×</button></div>
+<div id="lines"></div>
+
+<label>طريقة الاستلام</label>
+<div class="deliv">
+  <button type="button" id="btn-delivery" aria-pressed="true">توصيل 🚗</button>
+  <button type="button" id="btn-pickup" aria-pressed="false">استلام 🛍️</button>
+</div>
+
+<div id="delivery-box">
+  <label for="location">الموقع / العنوان <span class="req-star">*</span></label>
+  <div class="loc-row">
+    <input id="location" required>
+    <button type="button" class="loc-btn" id="get-loc">📍 موقعي</button>
+  </div>
+  <p class="fee-note">رسوم التوصيل تحدد حسب الموقع.</p>
+  <p class="loc-err" id="loc-err" role="alert" hidden>يرجى إدخال الموقع أو الضغط على «موقعي» لإتمام التوصيل.</p>
+</div>
+
+<div id="pickup-box" class="pickup-note" hidden>
+  يسعدنا تحضير طلبك بكل حب! بمجرد أن يكتمل ويصبح جاهزاً سنتواصل معك فوراً للاستلام.
+</div>
+
+<label for="note">ملاحظات</label><textarea id="note" rows="2"></textarea>
+<div class="total"><span>الإجمالي</span><span id="total"></span></div>
+<a class="send" id="send" target="_blank" rel="noopener">إرسال الطلب عبر الواتساب</a>
+</dialog>
+
+<script>
+const WA_PHONE='966567443980';
+const DEFAULT_CATS={cookie:'كوكيز',cake:'حلى وكيك',drink:'مشروبات'};
+const DEFAULT_ITEMS=[
+  {id:1,cat:'cookie',name:'كلاسيك كوكيز',price:5,icon:'c',color:'#e0a266',img:'',isNew:false,soldOut:false},
+  {id:2,cat:'cookie',name:'كوكيز كندر',price:6,icon:'c',color:'#d99a5b',img:'',isNew:false,soldOut:false},
+  {id:3,cat:'cookie',name:'دبل شوكلت',price:7,icon:'c',color:'#6e3b2a',img:'',isNew:false,soldOut:false},
+  {id:4,cat:'cookie',name:'ريد فيلفت',price:7,icon:'c',color:'#a81f3d',img:'',isNew:false,soldOut:false},
+  {id:5,cat:'cookie',name:'ميني شوكلت',price:3,icon:'m',color:'#d99a5b',img:'',isNew:false,soldOut:false},
+  {id:6,cat:'cookie',name:'كوكيز بايتس 15 حبه',price:20,icon:'b',color:'#d99a5b',img:'',isNew:false,soldOut:false},
+  {id:7,cat:'cake',name:'بودينغ',price:15,icon:'p',color:'#f3c98b',img:'',isNew:false,soldOut:false},
+  {id:8,cat:'cake',name:'كيكه كوكيز شوكلاته',price:25,icon:'k',color:'#6e3b2a',img:'',isNew:false,soldOut:false},
+  {id:9,cat:'cake',name:'كيكة كوكيز كندر',price:28,icon:'k',color:'#c98a4b',img:'',isNew:false,soldOut:false},
+  {id:10,cat:'cake',name:'كيكة كوكيز 6 انش شوكلاته',price:50,icon:'k',color:'#6e3b2a',img:'',isNew:false,soldOut:false},
+  {id:11,cat:'cake',name:'كيكة كوكيز 6 انش كندر',price:55,icon:'k',color:'#c98a4b',img:'',isNew:false,soldOut:false},
+  {id:14,cat:'drink',name:'قهوة V60',price:9,icon:'v',color:'#e8408a',img:'',isNew:false,soldOut:false},
+  {id:15,cat:'drink',name:'قهوة V60 محصول فاخر',price:12,icon:'v',color:'#a3004f',img:'',isNew:false,soldOut:false}
+];
+
+const ADDONS={write:{label:'كتابة',price:2},candle:{label:'كتابة وزينة وشمعة',price:3}};
+const MAX_ADDON_CHARS=6;
+const sanitizeAddonText=s=>String(s||'').replace(/[^A-Za-z]/g,'').slice(0,MAX_ADDON_CHARS);
+
+function icon(t,c){
+const chips=(x,y,r)=>[[-.45,-.35],[.35,-.45],[.05,.05],[-.35,.45],[.5,.3]].map(([a,b])=>`<circle cx="${x+a*r}" cy="${y+b*r}" r="${r*.13}" fill="#3d1a10"/>`).join('');
+const ck=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`+chips(x,y,r);
+const s={c:ck(32,32,21),m:ck(32,32,14),b:ck(23,26,11)+ck(42,28,11)+ck(31,42,11),
+p:`<path d="M14 30h36l-5 22H19z" fill="${c}"/><path d="M13 30q4-14 12-9 7-12 16 0 10-2 10 9z" fill="#fff" stroke="#a3004f" stroke-width="2"/>`,
+k:`<rect x="13" y="30" width="38" height="20" rx="5" fill="${c}"/><path d="M13 36v-3q0-5 6-5h26q6 0 6 5v3q-5 6-9 0-5 7-10 0-5 7-10 0-4 5-9 0z" fill="#4a2014"/><circle cx="32" cy="23" r="5" fill="#e8408a"/>`,
+v:`<path d="M17 12h30L37 28H27z" fill="${c}"/><path d="M22 34h20l4 18H18z" fill="#fff" stroke="#a3004f" stroke-width="2"/><path d="M21 42h22l2 9H19z" fill="#5a2a17"/>`};
+return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--card)"/>${s[t]||s.c}</svg>`}
+
+const $=i=>document.getElementById(i);
+let cats={...DEFAULT_CATS},items=JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+let cart={},itemAddons={},cat='all',deliveryType='delivery',toastTimer;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1600)}
+function fly(el,html,dx,dy,size){
+if(calm||!el)return;const r=el.getBoundingClientRect(),f=document.createElement('div');
+f.className='fly';f.innerHTML=html;f.style.cssText=`left:${r.left+r.width/2-size/2}px;top:${r.top}px;width:${size}px`;
+document.body.append(f);
+f.animate([{transform:'none',opacity:1},{transform:`translate(${dx/2}px,${dy/2-70}px) scale(1.15) rotate(180deg)`,opacity:1,offset:.5},{transform:`translate(${dx}px,${dy}px) scale(.3) rotate(360deg)`,opacity:.2}],{duration:700,easing:'ease-in-out'}).onfinish=()=>f.remove()}
+
+const THEME_PALETTES={
+  default:{outer:'#ffe4ef',ring:'#820742',inner:'#ffd9e8',text:'#820742'},
+  national:{outer:'#eef7f1',ring:'#005430',inner:'#dff0e5',text:'#005430'},
+  founding:{outer:'#f7efe4',ring:'#6e262b',inner:'#eadcc8',text:'#6e262b'}
+};
+function syncFavicon(themeKey){
+  const svg=$('brand-logo-svg');
+  if(!svg)return;
+  const pal=THEME_PALETTES[themeKey]||THEME_PALETTES.default;
+  const clone=svg.cloneNode(true);
+  const circles=clone.querySelectorAll('circle');
+  if(circles[0])circles[0].setAttribute('fill',pal.outer);
+  if(circles[1])circles[1].setAttribute('fill',pal.ring);
+  const sc=clone.querySelector('#scallop-shape');
+  if(sc)sc.setAttribute('fill',pal.inner);
+  clone.querySelectorAll('text').forEach(t=>t.setAttribute('fill',pal.text));
+  const svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(clone.outerHTML);
+  $('fav-icon').href=$('fav-shortcut').href=$('fav-apple').href=svgUrl;
+}
+function applyTheme(){
+  let t='default';
+  try{t=localStorage.getItem('jenan_theme')||'default';}catch(e){}
+  if(!THEME_PALETTES[t])t='default';
+  document.body.dataset.theme=t;
+  syncFavicon(t);
+}
+
+(function initLogo(){
+  const path=$('scallop-shape');
+  if(!path)return;
+  const cx=120,cy=120,baseR=84,amp=5.5,waves=24,steps=waves*8;
+  let d='';
+  for(let i=0;i<=steps;i++){
+    const a=(i/steps)*Math.PI*2;
+    const r=baseR+Math.cos(a*waves)*amp;
+    d+=(i===0?'M':'L')+(cx+Math.cos(a)*r).toFixed(2)+' '+(cy+Math.sin(a)*r).toFixed(2);
+  }
+  path.setAttribute('d',d+' Z');
+  applyTheme();
+})();
+
+function loadCatalog(){
+  try{
+    const sc=JSON.parse(localStorage.getItem('jenan_cats')||'null');
+    cats=(sc&&typeof sc==='object'&&Object.keys(sc).length)?sc:{...DEFAULT_CATS};
+    const si=JSON.parse(localStorage.getItem('jenan_items')||'null');
+    items=Array.isArray(si)?si:JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+  }catch(e){}
+  if(cat!=='all'&&!cats[cat])cat='all';
+  const validIds=new Set(items.map(i=>i.id));
+  for(const k of Object.keys(cart))if(!validIds.has(+k))delete cart[k];
+}
+
+try{
+  loadCatalog();
+  const d=JSON.parse(localStorage.getItem('jenan')||'{}');
+  for(const i of items)if(d[i.id]>0&&!i.soldOut)cart[i.id]=Math.min(99,d[i.id]|0);
+  const a=JSON.parse(localStorage.getItem('jenan_addons')||'{}');
+  if(a&&typeof a==='object')itemAddons=a;
+}catch(e){}
+
+const isBakeItem=i=>i.cat==='cake';
+const getAddon=id=>{
+  const a=itemAddons[id];
+  if(!a)return{type:'',text:''};
+  const type=a.type||(a.candle?'candle':a.write?'write':'');
+  return{type,text:type?sanitizeAddonText(a.text||''):''};
+};
+const addonPrice=id=>{const{type}=getAddon(id);return type&&ADDONS[type]?ADDONS[type].price:0};
+const escapeAttr=s=>String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const qty=id=>`<div class="qty"><button data-d="1" data-id="${id}" aria-label="زيادة">+</button><b>${cart[id]}</b><button data-d="-1" data-id="${id}" aria-label="إنقاص">−</button></div>`;
+
+function drawTabs(){
+  $('tabs').innerHTML=Object.entries({all:'الكل',...cats}).map(([k,v])=>`<button data-cat="${k}">${v}</button>`).join('');
+}
+
+function drawMenu(){
+  document.querySelectorAll('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat));
+  $('menu').innerHTML=Object.entries(cats).filter(([k])=>cat==='all'||cat===k).map(([k,title])=>{
+    const list=items.filter(i=>i.cat===k);
+    return list.length?`<section class="menu-sec"><h2>${title}</h2><div class="grid">${list.map(i=>`
+      <article class="item${cart[i.id]?' on':''}">
+        ${i.img?`<img class="thumb" src="${escapeAttr(i.img)}" alt="${escapeAttr(i.name)}">`:icon(i.icon,i.color)}
+        <h3>${i.name}${i.isNew?'<span class="badge-new">جديد</span>':''}</h3>
+        <div class="price">${i.price} <small>ر.س</small></div>
+        <div class="act">${i.soldOut?`<button class="add" disabled>نفذت الكمية</button>`:(cart[i.id]?qty(i.id):`<button class="add" data-d="1" data-id="${i.id}">أضف للسلة +</button>`)}</div>
+      </article>`).join('')}</div></section>`:'';
+  }).join('')||'<p class="empty">لا توجد منتجات حالياً</p>';
+}
+
+function order(){
+  const chosen=items.filter(i=>cart[i.id]&&!i.soldOut);
+  const total=chosen.reduce((s,i)=>(i.price+(isBakeItem(i)?addonPrice(i.id):0))*cart[i.id]+s,0);
+  const lines=chosen.map(i=>{
+    const q=cart[i.id];
+    let details='';
+    if(isBakeItem(i)){
+      const a=getAddon(i.id),parts=[];
+      if(a.type&&ADDONS[a.type]){
+        parts.push(`${ADDONS[a.type].label} +${ADDONS[a.type].price} ر.س`);
+        if(a.text.trim())parts.push(`العبارة: ${a.text.trim()}`);
+      }
+      if(parts.length)details=` (${parts.join(' | ')})`;
+    }
+    return `- ${i.name} × ${q}${details}`;
+  });
+  const note=$('note')?$('note').value.trim():'';
+  const loc=$('location')?$('location').value.trim():'';
+  const deliveryLines=deliveryType==='delivery'?[`طريقة الاستلام: توصيل إلى: ${loc}`,'رسوم التوصيل: تحدد حسب الموقع']:['طريقة الاستلام: استلام'];
+  const parts=['السلام عليكم ، حاب/ة أطلب منكم : ','',...lines,...(note?[`- ملاحظات: ${note}`]:[]),...deliveryLines,`الاجمالي : ${total} ر.س`];
+  return{chosen,total,text:parts.join('\n')};
+}
+
+function syncWaLink(){
+  const n=items.filter(i=>cart[i.id]&&!i.soldOut).reduce((s,i)=>s+cart[i.id],0);
+  const loc=$('location')?$('location').value.trim():'';
+  const missingLoc=deliveryType==='delivery'&&!loc;
+  $('loc-err').hidden=!missingLoc;
+  $('location').setAttribute('aria-invalid',missingLoc?'true':'false');
+  const canSend=n>0&&!missingLoc;
+  const{total,text}=order();
+  $('sum').textContent=$('total').textContent=total+' ر.س';
+  const s=$('send');
+  s.setAttribute('aria-disabled',!canSend);
+  if(canSend)s.href=`https://wa.me/${WA_PHONE}?text=`+encodeURIComponent(text);
+  else s.removeAttribute('href');
+}
+
+$('send').addEventListener('click',e=>{
+  const n=items.filter(i=>cart[i.id]&&!i.soldOut).reduce((s,i)=>s+cart[i.id],0);
+  if(!n){e.preventDefault();return toast('السلة فارغة');}
+  const loc=$('location')?$('location').value.trim():'';
+  if(deliveryType==='delivery'&&!loc){e.preventDefault();$('loc-err').hidden=false;$('location').focus();toast('يرجى إدخال الموقع أولاً');}
+});
+
+function drawCart(){
+  const chosen=items.filter(i=>cart[i.id]&&!i.soldOut);
+  const n=chosen.reduce((s,i)=>s+cart[i.id],0);
+  $('count').textContent=`عرض السلة (${n})`;
+  $('bar').hidden=!n;
+  $('lines').innerHTML=chosen.map(i=>{
+    const id=i.id,q=cart[id],ex=isBakeItem(i)?addonPrice(id):0,lineSub=(i.price+ex)*q;
+    let addonHtml='';
+    if(isBakeItem(i)){
+      const a=getAddon(id),showText=Boolean(a.type);
+      addonHtml=`<div class="addon-box">
+        <div class="addon-title">إضافات شموع وكتابة</div>
+        <div class="addon-opts">
+          <button type="button" class="addon-opt${a.type==='write'?' active':''}" aria-pressed="${a.type==='write'}" data-addon-id="${id}" data-addon-toggle="write">${ADDONS.write.label} (${ADDONS.write.price} ر.س)</button>
+          <button type="button" class="addon-opt${a.type==='candle'?' active':''}" aria-pressed="${a.type==='candle'}" data-addon-id="${id}" data-addon-toggle="candle">${ADDONS.candle.label} (${ADDONS.candle.price} ر.س)</button>
+        </div>
+        <div class="addon-wrap" ${showText?'':'hidden'}>
+          <input class="addon-text" type="text" maxlength="${MAX_ADDON_CHARS}" pattern="[A-Za-z]{1,${MAX_ADDON_CHARS}}" inputmode="latin" data-addon-text-id="${id}" value="${escapeAttr(a.text)}">
+          <div class="addon-note"><span>ملاحظة: 6 أحرف إنجليزية فقط</span><span data-addon-count-id="${id}">${a.text.length}/${MAX_ADDON_CHARS}</span></div>
+        </div>
+      </div>`;
+    }
+    return `<div class="line-card"><div class="line"><span>${i.name}<br><small>${lineSub} ر.س</small></span>${qty(id)}</div>${addonHtml}</div>`;
+  }).join('')||'<p class="empty">أضف أصنافك المفضلة من المنيو</p>';
+  syncWaLink();
+}
+
+document.addEventListener('click',e=>{
+  const tog=e.target.closest('[data-addon-toggle]');
+  if(tog){const id=+tog.dataset.addonId,type=tog.dataset.addonToggle,cur=getAddon(id);itemAddons[id]=cur.type===type?{type:'',text:''}:{type,text:cur.text};save();return}
+  const b=e.target.closest('[data-d]');
+  if(b){
+    const id=+b.dataset.id,it=items.find(x=>x.id===id);
+    if(!it||it.soldOut)return;
+    const card=b.closest('.item'),up=+b.dataset.d>0;
+    if(up&&card){$('bar').hidden=false;const el=card.querySelector('svg,img'),r=el.getBoundingClientRect(),to=$('bar').getBoundingClientRect();fly(el,el.outerHTML,to.left+to.width/2-r.left-r.width/2,to.top-r.top,r.width);toast('تم اضافة للسلة: '+card.querySelector('h3').textContent)}
+    cart[id]=Math.min(99,(cart[id]||0)+ +b.dataset.d);
+    if(cart[id]<1){delete cart[id];delete itemAddons[id]}
+    save();$('bar').classList.remove('pop');void $('bar').offsetWidth;$('bar').classList.add('pop');
+  }
+  const t=e.target.closest('[data-cat]');
+  if(t){cat=t.dataset.cat;$('menu').classList.remove('enter');void $('menu').offsetWidth;$('menu').classList.add('enter');drawMenu()}
+  else $('menu').classList.remove('enter');
+  const art=e.target.closest('.item svg');
+  if(art){const c=art.closest('.item');c.classList.remove('wiggle');void c.offsetWidth;c.classList.add('wiggle')}
+});
+
+document.addEventListener('input',e=>{
+  const txt=e.target.closest('[data-addon-text-id]');
+  if(txt){
+    const id=+txt.dataset.addonTextId,cur=getAddon(id),clean=sanitizeAddonText(txt.value);
+    if(txt.value!==clean)txt.value=clean;
+    const cnt=document.querySelector(`[data-addon-count-id="${id}"]`);
+    if(cnt)cnt.textContent=`${clean.length}/${MAX_ADDON_CHARS}`;
+    itemAddons[id]={...cur,text:clean};
+    try{localStorage.setItem('jenan_addons',JSON.stringify(itemAddons))}catch(err){}
+    syncWaLink();
+  }
+});
+
+window.addEventListener('storage',e=>{
+  if(e.key==='jenan_theme'){applyTheme()}
+  if(e.key==='jenan_cats'||e.key==='jenan_items'){loadCatalog();drawTabs();drawMenu();drawCart()}
+});
+
+function save(){try{localStorage.setItem('jenan',JSON.stringify(cart));localStorage.setItem('jenan_addons',JSON.stringify(itemAddons))}catch(e){}drawMenu();drawCart()}
+['location','note'].forEach(i=>{try{$(i).value=sessionStorage.getItem('j-'+i)||''}catch(e){}
+$(i).oninput=()=>{try{sessionStorage.setItem('j-'+i,$(i).value)}catch(e){}syncWaLink()}});
+function setDelivery(type){deliveryType=type;$('btn-delivery').setAttribute('aria-pressed',type==='delivery');$('btn-pickup').setAttribute('aria-pressed',type==='pickup');$('delivery-box').hidden=(type!=='delivery');$('location').required=(type==='delivery');$('pickup-box').hidden=(type!=='pickup');syncWaLink()}
+$('btn-delivery').onclick=()=>setDelivery('delivery');
+$('btn-pickup').onclick=()=>setDelivery('pickup');
+$('get-loc').onclick=()=>{
+  if(!navigator.geolocation)return toast('المتصفح لا يدعم تحديد الموقع');
+  toast('جاري تحديد موقعك...');
+  navigator.geolocation.getCurrentPosition(
+    pos=>{$('location').value=`https://maps.google.com/?q=${pos.coords.latitude},${pos.coords.longitude}`;$('location').dispatchEvent(new Event('input'));toast('تم تحديد الموقع بنجاح')},
+    ()=>toast('تعذر تحديد الموقع، يرجى تفعيل الـ GPS أو كتابته يدوياً')
+  );
+};
+$('bar').onclick=()=>$('cart').showModal();
+$('close').onclick=()=>$('cart').close();
+drawTabs();drawMenu();drawCart();
+</script>
+</body>
+</html>
